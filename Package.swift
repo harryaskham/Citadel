@@ -7,7 +7,8 @@ let package = Package(
     name: "Citadel",
     platforms: [
         .macOS(.v14),
-        .iOS(.v17)
+        .iOS(.v17),
+        .watchOS(.v10)
     ],
     products: [
         .library(
